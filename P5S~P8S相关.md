@@ -1,4 +1,5 @@
 汉化搬运自[SPL官方](https://github.com/NightmareXIV/Splatoon)
+
 这是国服用的,国际服可能丢字库,建议去官方下载原版
 
 ## >>> P5S >>>
