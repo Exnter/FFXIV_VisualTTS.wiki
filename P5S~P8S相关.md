@@ -1,4 +1,4 @@
-## P5S
+## >>> P5S >>>
 
 **分散-诱导-44分摊 (猛毒风暴)**
 ```
@@ -61,7 +61,7 @@
 
 ***
 
-## P6S
+## >>> P6S >>>
 
 **左右顺劈还是先前后顺劈**
 ```
@@ -88,3 +88,102 @@
 ```
 ~Lv2~{"Name":"P6S 麻将1-8","Group":"","ZoneLockH":[1084],"DCond":5,"ElementsL":[{"Name":"1","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"1","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a1t.avfx","refActorVFXMax":26000},{"Name":"2","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"2","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a2t.avfx","refActorVFXMax":26000},{"Name":"3","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"3","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a3t.avfx","refActorVFXMax":26000},{"Name":"4","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"4","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a4t.avfx","refActorVFXMax":26000},{"Name":"5","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"5","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a5t.avfx","refActorVFXMax":26000},{"Name":"6","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"6","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a6t.avfx","refActorVFXMax":26000},{"Name":"7","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"7","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a7t.avfx","refActorVFXMax":26000},{"Name":"8","type":1,"radius":0.0,"color":3372220415,"overlayBGColor":1895628028,"overlayTextColor":3355443452,"overlayFScale":1.72,"thicc":0.1,"overlayText":"8","refActorComparisonType":7,"includeOwnHitbox":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0361trg_a8t.avfx","refActorVFXMax":26000}],"UseTriggers":true,"Triggers":[{"Type":2,"Match":"（11381>30820）"}]}
 ```
+
+***
+
+## >>> P7S >>>
+
+**首个地火安全点**
+```
+~Lv2~{"Name":"P7S 首个地火安全点","Group":"P7S","ZoneLockH":[1086],"DCond":5,"ElementsL":[{"Name":"","type":3,"refY":40.0,"radius":7.0,"color":1342242303,"refActorNPCNameID":11374,"refActorRequireCast":true,"refActorCastId":[30767],"refActorComparisonType":6,"includeRotation":true}],"UseTriggers":true,"Triggers":[{"TimeBegin":10.0,"Duration":60.0}]}
+```
+
+***
+
+**鸟冲锋路径**
+```
+~Lv2~{"Name":"P7S 鸟冲锋路径","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"","type":3,"refY":50.0,"radius":4.0,"color":1174405375,"refActorNPCNameID":11379,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true}]}
+```
+
+***
+
+**AOE在哪个台子**
+```
+~Lv2~{"Name":"P7S 哪个台子不能站","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"","type":1,"radius":10.0,"color":1006633215,"refActorNPCNameID":11378,"refActorComparisonType":6,"onlyVisible":true,"Filled":true}]}
+```
+
+***
+
+**分散BUFF结束前检查是否重叠**
+```
+~Lv2~{"Name":"P7S 分散警察","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"3397 - spread","type":1,"radius":6.2,"color":1175846656,"overlayBGColor":4278190080,"overlayTextColor":4280024832,"overlayVOffset":2.0,"overlayFScale":2.0,"overlayText":"分散","refActorNameIntl":{"En":"*"},"refActorRequireBuff":true,"refActorBuffId":[3397,3308,3310,3391,3392,3393],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"Filled":true}]}
+```
+
+***
+
+**高亮显示分散重叠的玩家(DPS专用,无论哪个DPS)**
+```
+~Lv2~{"Name":"P7S DPS专用显示分散重叠","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"3397 - spread","type":1,"radius":6.2,"color":3355508706,"overlayBGColor":4278190080,"overlayTextColor":4280024832,"overlayVOffset":2.0,"overlayFScale":2.0,"thicc":4.0,"overlayText":"分散","refActorPlaceholder":["<d2>","<d3>","<d4>"],"refActorRequireBuff":true,"refActorBuffId":[3397,3308,3310,3391,3392,3393],"refActorUseBuffTime":true,"refActorBuffTimeMax":6.0,"refActorComparisonType":5}],"MaxDistance":6.2,"UseDistanceLimit":true,"DistanceLimitType":1}
+```
+
+
+**高亮显示分散重叠的玩家(T专用,无论哪个T)**
+```
+~Lv2~{"Name":"P7S T专用显示分散重叠","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"3397 - spread","type":1,"radius":6.2,"color":3355508706,"overlayBGColor":4278190080,"overlayTextColor":4280024832,"overlayVOffset":2.0,"overlayFScale":2.0,"thicc":4.0,"overlayText":"分散","refActorPlaceholder":["<t2>","<h1>","<h2>"],"refActorRequireBuff":true,"refActorBuffId":[3397,3308,3310,3391,3392,3393],"refActorUseBuffTime":true,"refActorBuffTimeMax":6.0,"refActorComparisonType":5}],"MaxDistance":6.2,"UseDistanceLimit":true,"DistanceLimitType":1}
+```
+
+
+**高亮显示分散重叠的玩家(H专用,无论哪个H)**
+```
+~Lv2~{"Name":"P7S H专用显示分散重叠","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"3397 - spread","type":1,"radius":6.2,"color":3355508706,"overlayBGColor":4278190080,"overlayTextColor":4280024832,"overlayVOffset":2.0,"overlayFScale":2.0,"thicc":4.0,"overlayText":"分散","refActorPlaceholder":["<t1>","<t2>","<h2>"],"refActorRequireBuff":true,"refActorBuffId":[3397,3308,3310,3391,3392,3393],"refActorUseBuffTime":true,"refActorBuffTimeMax":6.0,"refActorComparisonType":5}],"MaxDistance":6.2,"UseDistanceLimit":true,"DistanceLimitType":1}
+```
+
+***
+
+**分摊位置(安全点)**
+```
+~Lv2~{"Name":"分摊安全点","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"","type":1,"radius":3.0,"color":4294573824,"thicc":5.0,"overlayText":"在这分摊","refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[3311],"refActorUseBuffTime":true,"refActorBuffTimeMax":0.5,"onlyTargetable":true}],"Freezing":true,"FreezeFor":65.0,"IntervalBetweenFreezes":65.0}
+```
+
+**其它AOE**
+```
+~Lv2~{"Name":"P7S 前方砸地板","Group":"P7S","ZoneLockH":[1086,1085],"ElementsL":[{"Name":"","type":1,"offY":18.5,"offZ":-1.0,"radius":20.0,"color":1342177535,"refActorNPCNameID":11374,"refActorRequireCast":true,"refActorCastId":[30753],"refActorComparisonType":6,"includeRotation":true,"onlyTargetable":true,"AdditionalRotation":5.398303,"Filled":true},{"Name":"","type":1,"offY":18.5,"offZ":-1.0,"radius":20.0,"color":1342177535,"refActorNPCNameID":11374,"refActorRequireCast":true,"refActorCastId":[30753],"refActorComparisonType":6,"includeRotation":true,"onlyTargetable":true,"AdditionalRotation":0.884882,"Filled":true}]}
+```
+```
+~Lv2~{"Name":"P7S 树根突刺左","Group":"P7S","ZoneLockH":[1086],"DCond":5,"ElementsL":[{"Name":"左左左","type":2,"refX":81.68074,"refY":82.804276,"offX":105.04228,"offY":124.92065,"radius":12.0,"color":1693776274}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":5.0,"Match":"(11374>30755)"}]}
+```
+```
+~Lv2~{"Name":"P7S 树根突刺右","Group":"P7S","ZoneLockH":[1086],"DCond":5,"ElementsL":[{"Name":"右右右","type":2,"refX":119.07414,"refY":82.98595,"offX":94.3094,"offY":124.40893,"radius":12.0,"color":1693776274}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":5.0,"Match":"(11374>30756)"}]}
+```
+
+***
+
+**塔刷哪了**
+```
+~Lv2~{"Name":"P7S 塔呢","Group":"","ZoneLockH":[1086],"ElementsL":[{"Name":"Tower","type":1,"radius":5.0,"color":1342177535,"overlayText":"塔","refActorNPCID":2013075,"refActorRequireAllBuffs":true,"refActorRequireBuffsInvert":true,"refActorComparisonType":4,"tether":true,"Filled":true,"LimitDistanceInvert":true,"DistanceSourceX":105.63135,"DistanceSourceY":85.99965,"DistanceSourceZ":-1.9073486E-06}]}
+```
+
+***
+
+**一运安全点**
+```
+~Lv2~{"Name":"P7S 一运安全点","Group":"","ZoneLockH":[1086],"DCond":5,"ElementsL":[{"Name":"Station1","type":1,"offX":11.3,"offY":4.22,"offZ":-1.0,"radius":1.0,"thicc":2.5,"refActorNPCID":11374,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"Filled":true},{"Name":"Station2","type":1,"offX":19.6,"offY":17.66,"offZ":-1.0,"radius":1.0,"thicc":2.5,"refActorNPCID":11374,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"Filled":true},{"Name":"Station3","type":1,"offX":7.92,"offY":36.56,"offZ":-1.0,"radius":1.0,"thicc":2.5,"refActorNPCID":11374,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"Filled":true},{"Name":"Station4","type":1,"offX":-8.38,"offY":34.14,"offZ":-1.0,"radius":1.0,"refActorNPCID":11374,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"Filled":true},{"Name":"Station5","type":1,"offX":-19.1,"offY":17.74,"offZ":-1.0,"radius":1.0,"refActorNPCID":11374,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"Filled":true},{"Name":"Station6","type":1,"offX":-12.18,"offY":3.82,"offZ":-1.0,"radius":1.0,"refActorNPCID":11374,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"TimeBegin":0.5,"Duration":25.0,"Match":"(11374>31311)"}]}
+```
+
+***
+
+**牛或鸟连线**
+```
+~Lv2~{"Name":"P7S 牛鸟连线","Group":"P7S","ZoneLockH":[1086],"ElementsL":[{"Name":"Bullish Swipe","type":4,"refY":41.18,"offX":0.12,"offY":0.38,"radius":17.84,"coneAngleMin":-46,"coneAngleMax":48,"color":3369457109,"thicc":0.0,"refActorNPCID":11380,"refActorRequireCast":true,"refActorCastId":[30744],"refActorCastTimeMax":3.1000001,"FillStep":0.763,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"LineAddPlayerHitboxLengthXA":true,"LineAddPlayerHitboxLengthYA":true,"LineAddPlayerHitboxLengthZA":true,"Filled":true},{"Name":"Bullish Slash","type":4,"refY":41.18,"radius":50.0,"coneAngleMin":-20,"coneAngleMax":20,"color":3355443436,"refActorNPCID":11380,"refActorRequireCast":true,"FillStep":50.0,"refActorComparisonType":4,"includeRotation":true,"onlyVisible":true,"LineAddPlayerHitboxLengthXA":true,"LineAddPlayerHitboxLengthYA":true,"LineAddPlayerHitboxLengthZA":true,"Filled":true,"DistanceSourceX":116.65025,"DistanceSourceY":90.95252,"DistanceSourceZ":0.0099983215},{"Name":"fensan","type":1,"radius":2.51,"refActorComparisonType":7,"includeRotation":true,"Filled":true,"refActorVFXPath":"vfx/lockon/eff/m0796_trg_AE_0a1.avfx","refActorVFXMax":13385}],"Phase":1}
+```
+
+***
+
+**脑死解法12点(T站一起无敌,AOE平台为12点)提醒**
+```
+~Lv2~{"Name":"P7S 脑死12点在哪","Group":"P7S","ZoneLockH":[1086],"DCond":5,"ElementsL":[{"Name":"12 oclock （1）","type":1,"radius":2.0,"color":1006633207,"overlayText":"12 oclock","refActorNPCNameID":11378,"refActorComparisonType":6,"onlyVisible":true,"tether":true,"Filled":true,"LimitDistance":true,"DistanceSourceX":99.996,"DistanceSourceY":116.3884,"DistanceSourceZ":0.010002136,"DistanceMax":2.0},{"Name":"12 oclock （2）","type":1,"radius":2.0,"color":1007159536,"overlayText":"12 oclock","refActorNPCNameID":11378,"refActorComparisonType":6,"onlyVisible":true,"tether":true,"Filled":true,"LimitDistance":true,"DistanceSourceX":114.29969,"DistanceSourceY":91.99989,"DistanceSourceZ":0.010000229,"DistanceMax":2.0},{"Name":"12 oclock （3）","type":1,"radius":2.0,"color":1007159536,"overlayText":"12 oclock","refActorNPCNameID":11378,"refActorComparisonType":6,"onlyVisible":true,"tether":true,"Filled":true,"LimitDistance":true,"DistanceSourceX":85.7224,"DistanceSourceY":91.65758,"DistanceSourceZ":0.010002136,"DistanceMax":2.0}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":25.0,"Match":"(11374>31312)","ResetOnTChange":false},{"Type":2,"Duration":25.0,"Match":"(11374>31313)","ResetOnTChange":false}]} 
+```
+
+***
+
+## >>> p8s 门神 >>>
