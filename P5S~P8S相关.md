@@ -1,3 +1,5 @@
+汉化搬运自[SPL官方](https://github.com/NightmareXIV/Splatoon)
+
 ## >>> P5S >>>
 
 **分散-诱导-44分摊 (猛毒风暴)**
@@ -187,3 +189,167 @@
 ***
 
 ## >>> p8s 门神 >>>
+
+**蛇的大钢铁**
+```
+~Lv2~{"Name":"P8S 蛇的大钢铁","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":1,"radius":0.2,"color":2348810495,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31052],"refActorUseCastTime":true,"refActorCastTimeMax":11.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeHitbox":true,"onlyTargetable":true,"Filled":true}],"Phase":1}
+```
+
+***
+
+**显示蛇鸟地砖AOE**
+```
+~Lv2~{"Name":"P8S AOE显示统合_1","Group":"P8S-1","ElementsL":[{"Name":"Arena tiles/光劍畫地板","type":3,"refY":-5.0,"offY":5.0,"radius":5.0,"color":1687393270,"thicc":5.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31015],"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Sunforge (bird 1)去中間(畫圖右)","type":3,"refX":14.0,"refY":20.0,"offX":14.0,"offY":-20.0,"radius":7.0,"color":1683540695,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[30993],"refActorUseCastTime":true,"refActorCastTimeMax":8.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"LineAddHitboxLengthXA":true},{"Name":"Sunforge (bird 2)去中間(畫圖左)","type":3,"refX":-14.0,"refY":20.0,"offX":-14.0,"offY":-20.0,"radius":7.0,"color":1683540695,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[30993],"refActorUseCastTime":true,"refActorCastTimeMax":8.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"LineAddHitboxLengthXA":true},{"Name":"Sunforge (snake)/去兩邊","type":3,"refY":20.0,"offY":-20.0,"radius":7.0,"color":1683540695,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[30992],"refActorUseCastTime":true,"refActorCastTimeMax":8.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true},{"Name":"Creation at command (middle)/分身去兩邊","type":3,"refY":40.0,"radius":7.0,"color":1683540695,"refActorNPCNameID":11405,"refActorRequireCast":true,"refActorCastId":[31058],"refActorUseCastTime":true,"refActorCastTimeMax":8.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"DistanceSourceX":101.73789,"DistanceSourceY":113.62963},{"Name":"Creation at command (sides)/分身去中間","type":3,"refY":7.0,"offY":20.0,"radius":40.0,"color":1683540695,"refActorNPCNameID":11405,"refActorRequireCast":true,"refActorCastId":[31059],"refActorUseCastTime":true,"refActorCastTimeMax":8.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"DistanceSourceX":101.73789,"DistanceSourceY":113.62963},{"Name":"Fourfold First Cast/畫火圈 ","type":1,"radius":23.2,"color":1349909939,"thicc":5.0,"refActorNPCNameID":11404,"refActorRequireCast":true,"refActorCastId":[31054,31013,31014],"refActorComparisonType":6,"Filled":true}],"Phase":1}
+```
+
+***
+
+**BOSS技能存了啥**
+```
+~Lv2~{"Name":"P8S 存了分散","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":1,"radius":0.0,"overlayBGColor":3355443200,"overlayTextColor":4278255599,"overlayFScale":1.5,"thicc":0.0,"overlayText":"< 分散_等会放 >","refActorNPCNameID":11399,"refActorUseCastTime":true,"refActorCastTimeMax":60.0,"refActorUseOvercast":true,"refActorRequireBuff":true,"refActorBuffId":[2552],"refActorComparisonType":6,"onlyTargetable":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":60.0,"Match":"(11399>30996)"}],"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 存了分摊","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":1,"radius":0.0,"overlayBGColor":3355443200,"overlayTextColor":4294965504,"overlayFScale":1.5,"thicc":0.0,"overlayText":"> 分摊_等会放 <","refActorNPCNameID":11399,"refActorUseCastTime":true,"refActorCastTimeMax":60.0,"refActorUseOvercast":true,"refActorRequireBuff":true,"refActorBuffId":[2552],"refActorComparisonType":6,"onlyTargetable":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":60.0,"Match":"(11399>30997)"},{"Type":2,"Duration":60.0,"Match":"(11399>30998)"}],"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 44分摊","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":1,"radius":0.0,"overlayBGColor":3355443200,"overlayTextColor":4278190335,"overlayFScale":1.5,"thicc":0.0,"overlayText":">>> 4人分摊_等会放 <<<","refActorNPCNameID":11399,"refActorUseCastTime":true,"refActorCastTimeMax":60.0,"refActorUseOvercast":true,"refActorRequireBuff":true,"refActorBuffId":[2552],"refActorComparisonType":6,"onlyTargetable":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":60.0,"Match":"(11399>30999)"}],"Phase":1}
+```
+
+***
+
+**存储分散重叠警告**
+```
+~Lv2~{"Name":"P8S 存储技分散警察","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":1,"radius":6.2,"color":3355508223,"thicc":5.0,"refActorPlaceholder":["<2>","<3>","<4>","<5>","<6>","<7>","<8>"],"refActorComparisonType":5},{"Name":"","type":1,"radius":6.2,"color":1342177535,"thicc":5.0,"refActorPlaceholder":["<1>","<2>","<3>","<4>","<5>","<6>","<7>","<8>"],"refActorComparisonType":5,"refActorType":1,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":6.5,"Match":"(11399>31005)"}],"MaxDistance":6.2,"UseDistanceLimit":true,"DistanceLimitType":1,"Phase":1}
+```
+
+***
+
+**2人分摊提醒(如果是固定分摊对象,填你组另外一个人的名字,可以连线到他,不填就只提醒不连线)**
+```
+~Lv2~{"Name":"P8S 分摊提醒","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"分摊搭档","type":1,"radius":0.0,"color":3372217088,"thicc":5.0,"refActorName":"名字填这","onlyTargetable":true,"tether":true},{"Name":"Reminder","type":1,"radius":0.0,"overlayBGColor":4278190080,"overlayTextColor":4294959104,"overlayVOffset":2.0,"overlayFScale":2.0,"thicc":0.0,"overlayText":"> 2人分摊 <","refActorType":1}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":6.5,"Match":"(11399>31006)"}],"MaxDistance":6.2,"UseDistanceLimit":true,"DistanceLimitType":1,"Phase":1}
+```
+
+***
+
+**显示BOSS对你的直线AOE**
+```
+~Lv2~{"Name":"P8S BOSS八方分散直线AOE","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":3,"refY":30.0,"radius":2.5,"color":1677766143,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31007],"refActorComparisonType":6,"includeRotation":true,"onlyTargetable":true,"FaceMe":true}],"Phase":1}
+```
+
+***
+
+**显示哪两个火坑要放AOE**
+```
+~Lv2~{"Name":"P8S 场地大钢铁范围","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Cardinal","type":1,"offY":30.0,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":3.1241393,"RotationMin":3.159046},{"Name":"Cardinal","type":1,"offY":30.0,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":1.553343,"RotationMin":1.5882496},{"Name":"Cardinal","type":1,"offY":30.0,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":-0.017453292,"RotationMin":0.017453292},{"Name":"Cardinal","type":1,"offY":30.0,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":-1.5882496,"RotationMin":-1.553343},{"Name":"Intercardinal","type":1,"offY":42.38,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":-0.80285144,"RotationMin":-0.7679449},{"Name":"Intercardinal","type":1,"offY":42.38,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":2.3387413,"RotationMin":2.3736477},{"Name":"Intercardinal","type":1,"offY":42.38,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":0.7679449,"RotationMin":0.80285144},{"Name":"Intercardinal","type":1,"offY":42.38,"radius":23.2,"color":1349909939,"refActorNPCNameID":11404,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true,"Filled":true,"LimitRotation":true,"RotationMax":-2.3736477,"RotationMin":-2.3387413}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.0,"Match":"(11399>30960)","MatchDelay":9.3},{"Type":2,"Duration":1.0,"Match":"(11399>30960)","MatchDelay":18.3}],"Phase":1,"Freezing":true,"FreezeFor":6.6,"IntervalBetweenFreezes":5.0}
+```
+
+***
+
+**车轴踩地板分散重叠警告**
+```
+~Lv2~{"Name":"P8S 踩地板分散警察","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":1,"radius":6.2,"color":3355508223,"thicc":5.0,"refActorPlaceholder":["<2>","<3>","<4>","<5>","<6>","<7>","<8>"],"refActorComparisonType":5},{"Name":"","type":1,"radius":6.2,"color":1342177535,"thicc":5.0,"refActorPlaceholder":["<1>","<2>","<3>","<4>","<5>","<6>","<7>","<8>"],"refActorComparisonType":5,"refActorType":1,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":12.5,"Match":"(11399>31027)"}],"MaxDistance":6.2,"UseDistanceLimit":true,"DistanceLimitType":1,"Phase":1}
+```
+
+***
+
+**小蛇停在哪**
+```
+~Lv2~{"Name":"P8S 小蛇停在哪","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":1,"radius":3.0,"color":3372155125,"thicc":5.0,"refActorNPCNameID":11517,"refActorRequireCast":true,"refActorCastId":[31019],"refActorComparisonType":6,"tether":true,"Filled":true}],"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 小蛇位置强调","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":3,"refX":-1.0,"refY":1.0,"offX":1.0,"offY":-1.0,"radius":0.0,"color":3372155106,"thicc":4.0,"refActorNPCNameID":11517,"refActorComparisonType":6,"onlyTargetable":true},{"Name":"","type":3,"refX":-1.0,"refY":-1.0,"offX":1.0,"offY":1.0,"radius":0.0,"color":3372155106,"thicc":4.0,"refActorNPCNameID":11517,"refActorComparisonType":6,"onlyTargetable":true}],"Phase":1}
+```
+
+***
+
+**检查是否面向小蛇,确保红线区域内不存在紫线就不会被石化**
+```
+~Lv2~{"Name":"P8S 石化面向检查","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":3,"refY":50.0,"radius":0.0,"thicc":10.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":0.80285144},{"Name":"","type":3,"refY":50.0,"radius":0.0,"thicc":10.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":5.480334}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":7.5,"Match":"(11517>31019)"}],"Phase":1}
+```
+
+***
+
+**强化蛇外部场地AOE**
+```
+~Lv2~{"Name":"P8S 强化蛇外部场地AOE","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":3,"refY":40.0,"radius":5.0,"color":1677762815,"refActorNPCNameID":11405,"refActorRequireCast":true,"refActorCastId":[31026],"refActorUseCastTime":true,"refActorCastTimeMax":8.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"onlyVisible":true}],"Phase":1}
+```
+
+***
+
+**显示分摊和探照灯的人**
+```
+~Lv2~{"Name":"P8S 强化蛇特殊buff","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"Stack","type":1,"radius":5.0,"overlayBGColor":4278190080,"overlayTextColor":4278190335,"thicc":7.5,"overlayText":">>> 4人分摊 <<<","refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[3327],"refActorUseBuffTime":true,"refActorBuffTimeMax":9.0,"onlyTargetable":true},{"Name":"Petrifaction","type":1,"radius":2.0,"color":4278255605,"overlayBGColor":4278190080,"overlayTextColor":3355508223,"thicc":10.0,"overlayText":"石化","refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[3352],"refActorUseBuffTime":true,"refActorBuffTimeMax":9.0,"onlyTargetable":true}],"Phase":1}
+```
+
+***
+
+**强化车大钢铁或击退**
+```
+~Lv2~{"Name":"P8S 强化车大钢铁或击退","Group":"P8S-1","ZoneLockH":[1088],"ElementsL":[{"Name":"Crush/Out","type":1,"offY":20.0,"radius":30.0,"color":1677780223,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31237],"refActorComparisonType":6,"includeRotation":true,"onlyTargetable":true,"Filled":true},{"Name":"Impact/Knockback","type":1,"offY":20.0,"radius":0.0,"color":4278190335,"overlayBGColor":4278190080,"overlayTextColor":4278190335,"overlayFScale":5.0,"thicc":10.0,"overlayText":"击退","refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31236],"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"onlyTargetable":true,"tether":true}],"Phase":1}
+```
+
+***
+
+**车轴连续技提示 (需要版本v2.1.0.7以上才会生效)**
+```
+~Lv2~{"Name":"P8S 车轴连续技-1","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":0.5}],"Freezing":true,"FreezeFor":11.3,"IntervalBetweenFreezes":20.0,"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 车轴连续技-2","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":3.3}],"Freezing":true,"FreezeFor":14.0,"IntervalBetweenFreezes":20.0,"FreezeDisplayDelay":8.9,"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 车轴连续技-3","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":5.5}],"Freezing":true,"FreezeFor":15.4,"IntervalBetweenFreezes":20.0,"FreezeDisplayDelay":11.9,"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 车轴连续技-4","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":1677721855,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":7.5}],"Freezing":true,"FreezeFor":15.8,"IntervalBetweenFreezes":20.0,"FreezeDisplayDelay":13.3,"Phase":1}
+```
+
+***
+
+**车轴连续技提前显示(比较淡)**
+```
+~Lv2~{"Name":"P8S 车轴连续技提前显示-2","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"color":1006690047,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":503373567,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":503373567,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":3.3}],"Freezing":true,"FreezeFor":8.9,"IntervalBetweenFreezes":20.0,"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 车轴连续技提前显示-3","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"color":1006690047,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":503373567,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":503373567,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":5.5}],"Freezing":true,"FreezeFor":11.9,"IntervalBetweenFreezes":20.0,"FreezeDisplayDelay":6.8,"Phase":1}
+```
+```
+~Lv2~{"Name":"P8S 车轴连续技提前显示-4","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":4,"radius":20.0,"coneAngleMax":360,"color":1006690047,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"AOE","type":1,"radius":30.0,"color":503373567,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true},{"Name":"Dash","type":3,"refY":40.0,"radius":7.0,"color":503373567,"thicc":4.0,"refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31035],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":7.5}],"Freezing":true,"FreezeFor":13.3,"IntervalBetweenFreezes":20.0,"FreezeDisplayDelay":9.8,"Phase":1}
+```
+
+***
+
+**车轴连续技处理位置提醒**
+```
+~Lv2~{"Name":"P8S 车轴连续技处理位置提醒","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"Knockback","type":1,"radius":0.0,"overlayBGColor":4278190080,"overlayTextColor":4278190335,"overlayFScale":1.5,"thicc":0.0,"overlayText":"Last: >>> 击退 <<<","refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31036],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"FillStep":15.0,"refActorComparisonType":6,"includeRotation":true},{"Name":"AOE","type":1,"radius":0.0,"color":1677721855,"overlayBGColor":4278190080,"overlayTextColor":4278255615,"overlayFScale":1.5,"thicc":0.0,"overlayText":"Last: <<< AOE远离 >>>","refActorNPCNameID":11399,"refActorRequireCast":true,"refActorCastId":[31037],"refActorCastTimeMin":9.0,"refActorCastTimeMax":12.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true,"tether":true,"Filled":true}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":1.5,"Match":"(11399>31032)","MatchDelay":7.5}],"Phase":1,"Freezing":true,"FreezeFor":15.8,"IntervalBetweenFreezes":20.0}
+```
+
+***
+
+**场地黑线位置强化提醒**
+```
+~Lv2~{"Name":"P8S 场地黑线强化","Group":"P8S-1","ZoneLockH":[1088],"DCond":5,"ElementsL":[{"Name":"","type":2,"refX":93.0,"refY":80.0,"offX":93.0,"offY":120.0,"radius":0.0,"thicc":5.0},{"Name":"","type":2,"refX":107.0,"refY":80.0,"offX":107.0,"offY":120.0,"radius":0.0,"thicc":5.0},{"Name":"","type":2,"refX":80.0,"refY":107.0,"offX":120.0,"offY":107.0,"radius":0.0,"thicc":5.0},{"Name":"","type":2,"refX":80.0,"refY":93.0,"offX":120.0,"offY":93.0,"radius":0.0,"thicc":5.0}],"UseTriggers":true,"Triggers":[{"Type":2,"Duration":8.0,"Match":">30993"},{"Type":2,"Duration":8.0,"Match":">30992"},{"Type":2,"Duration":8.0,"Match":">31058"},{"Type":2,"Duration":8.0,"Match":">31059"}],"Phase":1}
+```
+
+***
+
+## >>> P8S本体 >>>
+
+**左右半场AOE**
+```
+~Lv2~{"Name":"P8S2 左右半场AOE","Group":"P8S-2","ZoneLockH":[1088],"ElementsL":[{"Name":"Right","type":3,"refX":-10.0,"refY":45.0,"offX":-10.0,"radius":10.0,"color":1677721855,"refActorNPCNameID":11402,"refActorRequireCast":true,"refActorCastId":[31192],"refActorUseCastTime":true,"refActorCastTimeMax":7.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true},{"Name":"Left","type":3,"refX":10.0,"refY":45.0,"offX":10.0,"radius":10.0,"color":1677721855,"refActorNPCNameID":11402,"refActorRequireCast":true,"refActorCastId":[31191],"refActorUseCastTime":true,"refActorCastTimeMax":7.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true}],"Phase":2}
+```
+
+***
+
+**横向直线AOE第几排安全**
+```
+~Lv2~{"Name":"P8S2 第几排安全","Group":"P8S-2","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":3,"refY":40.0,"radius":5.0,"color":1677787131,"refActorNPCNameID":11406,"refActorRequireCast":true,"refActorCastId":[31371],"refActorCastTimeMax":7.0,"refActorUseOvercast":true,"refActorComparisonType":6,"includeRotation":true}],"Phase":2}
+```
+
+***
+
+**显示最后阶段塔的分布**
+```
+~Lv2~{"Name":"P8S2 最后阶段塔刷哪","Group":"P8S-2","ZoneLockH":[1088],"ElementsL":[{"Name":"","type":1,"radius":3.0,"color":4278190335,"thicc":5.0,"refActorNPCNameID":11402,"refActorRequireCast":true,"refActorCastId":[31196],"refActorUseCastTime":true,"refActorCastTimeMin":3.0,"refActorCastTimeMax":7.0,"refActorComparisonType":6},{"Name":"","type":1,"radius":3.0,"color":4278255611,"thicc":5.0,"refActorNPCNameID":11402,"refActorRequireCast":true,"refActorCastId":[31196],"refActorUseCastTime":true,"refActorCastTimeMax":3.0,"refActorComparisonType":6}],"Phase":2}
+```
