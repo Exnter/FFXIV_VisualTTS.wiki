@@ -1,6 +1,6 @@
 汉化搬运自[SPL官方](https://github.com/NightmareXIV/Splatoon)
 
-**这是国服用的**,国际服要打中文补丁才能显示正常
+**这是国服用的**,国际服建议使用SPL原版
 
 ## >>> P5S >>>
 
